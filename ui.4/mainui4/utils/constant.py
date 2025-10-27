@@ -1,0 +1,6 @@
+MAIN_URL = 'http://127.0.0.1:8000/'
+TITLE_SITE = 'فروشگاه'
+USER_TOKEN='09123900312'
+
+# USER URL AIP
+USER_REGISTER_VERIFY=MAIN_URL+'user/register_verify'

@@ -1,0 +1,23 @@
+{# templates/experts.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}بزرگان ایرانی - HRSight{% endblock %}
+
+{% block content %}
+<section class="experts">
+    <h1>بزرگان ایرانی در حوزه منابع انسانی</h1>
+    
+    <div class="experts-grid">
+        <!-- محتوای بزرگان ایرانی -->
+        <div class="expert-card">
+            <img src="{% static 'images/expert1.jpg' %}" alt="نام کارشناس">
+            <h3>نام کارشناس</h3>
+            <p>توضیحات کوتاه درباره تخصص و زمینه فعالیت</p>
+            <a href="#" class="expert-link">مشاهده پروفایل</a>
+        </div>
+        
+        <!-- تکرار برای سایر کارشناسان -->
+    </div>
+</section>
+{% endblock %}

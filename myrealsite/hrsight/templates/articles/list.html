@@ -1,0 +1,54 @@
+{# templates/articles/list.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}لیست مقالات - HRSight{% endblock %}
+
+{% block content %}
+<section class="article-list">
+    <h1>همه مقالات</h1>
+
+    <div class="filter-bar">
+        <span>مرتب‌سازی بر اساس:</span>
+        <a href="?sort=popular" class="{% if sort == 'popular' %}active{% endif %}">پربازدیدترین</a>
+        <a href="?sort=newest" class="{% if sort == 'newest' %}active{% endif %}">جدیدترین</a>
+        <a href="?sort=oldest" class="{% if sort == 'oldest' %}active{% endif %}">قدیمی‌ترین</a>
+    </div>
+
+    <div class="articles-grid">
+        {% for article in articles %}
+        <div class="article-card">
+            <img src="{{ article.main_image.url }}" alt="{{ article.title }}">
+            <div class="article-meta">
+                <span><i class="far fa-clock"></i> {{ article.reading_time }} دقیقه</span>
+                <span><i class="far fa-calendar"></i> {{ article.publish_date|date:"Y/m/d" }}</span>
+            </div>
+            <h3>{{ article.title }}</h3>
+            <p>{{ article.summary|truncatewords:20 }}</p>
+            <a href="{% url 'article-detail' article.slug %}" class="read-more">مطالعه مقاله</a>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- صفحه‌بندی -->
+    {% if articles.has_other_pages %}
+    <div class="pagination">
+        {% if articles.has_previous %}
+        <a href="?page={{ articles.previous_page_number }}{% if sort %}&sort={{ sort }}{% endif %}">قبلی</a>
+        {% endif %}
+
+        {% for i in articles.paginator.page_range %}
+        {% if articles.number == i %}
+        <span class="current-page">{{ i }}</span>
+        {% else %}
+        <a href="?page={{ i }}{% if sort %}&sort={{ sort }}{% endif %}">{{ i }}</a>
+        {% endif %}
+        {% endfor %}
+
+        {% if articles.has_next %}
+        <a href="?page={{ articles.next_page_number }}{% if sort %}&sort={{ sort }}{% endif %}">بعدی</a>
+        {% endif %}
+    </div>
+    {% endif %}
+</section>
+{% endblock %}

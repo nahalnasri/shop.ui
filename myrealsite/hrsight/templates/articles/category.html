@@ -1,0 +1,33 @@
+{# templates/articles/category.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}مقالات دسته‌بندی {{ category_name }} - HRSight{% endblock %}
+
+{% block content %}
+<section class="category-articles">
+    <h1>مقالات دسته‌بندی "{{ category_name }}"</h1>
+    
+    <div class="category-header">
+        <div class="category-info">
+            <p>تعداد مقالات: {{ articles_count }}</p>
+            <p>آخرین مقاله: {{ latest_article.title }}</p>
+        </div>
+    </div>
+    
+    <div class="articles-grid">
+        {% for article in articles %}
+        <div class="article-card">
+            <img src="{{ article.main_image.url }}" alt="{{ article.title }}">
+            <div class="article-meta">
+                <span><i class="far fa-clock"></i> {{ article.reading_time }} دقیقه</span>
+                <span><i class="far fa-eye"></i> {{ article.view_count }} بازدید</span>
+            </div>
+            <h3>{{ article.title }}</h3>
+            <p>{{ article.summary|truncatewords:15 }}</p>
+            <a href="{% url 'article-detail' article.slug %}" class="read-more">مطالعه مقاله</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

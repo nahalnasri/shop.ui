@@ -1,0 +1,8 @@
+{% extend 'base.html' %}
+{% block content %}
+    <from method="post">
+    {% csrf_token %}
+    {{ from.as_p}}
+    <botton class='form-control' type="submit">Submit</botton>
+    </from>
+{% endblock %}

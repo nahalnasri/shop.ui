@@ -1,0 +1,82 @@
+{# templates/articles/detail.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ article.title }} - HRSight{% endblock %}
+
+{% block content %}
+<article class="article-detail">
+    <div class="article-header">
+        <h1>{{ article.title }}</h1>
+
+        <div class="article-meta">
+            <div class="meta-item">
+                <i class="far fa-clock"></i>
+                <span>زمان مطالعه: {{ article.reading_time }} دقیقه</span>
+            </div>
+            <div class="meta-item">
+                <i class="far fa-eye"></i>
+                <span>تعداد بازدید: {{ article.view_count }}</span>
+            </div>
+            <div class="meta-item">
+                <i class="far fa-calendar"></i>
+                <span>تاریخ انتشار: {{ article.publish_date|date:"Y/m/d" }}</span>
+            </div>
+            {% if article.translator %}
+            <div class="meta-item">
+                <i class="fas fa-user-edit"></i>
+                <span>مترجم: {{ article.translator }}</span>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="article-image">
+        <img src="{{ article.main_image.url }}" alt="{{ article.title }}">
+    </div>
+
+    <div class="article-content">
+        {{ article.content|linebreaks }}
+    </div>
+
+    <div class="article-tags">
+        {% for tag in article.tags.all %}
+        <a href="#" class="tag">{{ tag.name }}</a>
+        {% endfor %}
+    </div>
+
+    <section class="comments">
+        <h2>نظرات کاربران</h2>
+
+        {% if user.is_authenticated %}
+        <form method="post" class="comment-form">
+            {% csrf_token %}
+            <textarea name="text" placeholder="نظر خود را بنویسید..." required></textarea>
+            <button type="submit">ارسال نظر</button>
+        </form>
+        {% else %}
+        <p class="login-prompt">
+            برای ارسال نظر <a href="{% url 'login' %}">وارد حساب کاربری</a> خود شوید
+        </p>
+        {% endif %}
+
+        <div class="comments-list">
+            {% for comment in article.comments.all %}
+            {% if comment.is_active %}
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="user">{{ comment.user.username }}</span>
+                    <span class="date">{{ comment.created_at|date:"Y/m/d" }}</span>
+                </div>
+                <div class="comment-text">
+                    {{ comment.text|linebreaks }}
+                </div>
+            </div>
+            {% endif %}
+            {% empty %}
+            <p class="no-comments">هنوز نظری ثبت نشده است.</p>
+            {% endfor %}
+        </div>
+    </section>
+</article>
+{% endblock %}

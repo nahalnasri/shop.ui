@@ -1,0 +1,36 @@
+{# templates/search_results.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}نتایج جستجو برای "{{ query }}" - HRSight{% endblock %}
+
+{% block content %}
+<section class="search-results">
+    <h1>نتایج جستجو برای "{{ query }}"</h1>
+
+    {% if results %}
+    <div class="results-count">
+        <p>تعداد نتایج: {{ results|length }}</p>
+    </div>
+
+    <div class="results-list">
+        {% for article in results %}
+        <div class="result-item">
+            <h2><a href="{% url 'article-detail' article.slug %}">{{ article.title }}</a></h2>
+            <div class="result-meta">
+                <span>دسته‌بندی: {{ article.get_category_display }}</span>
+                <span>زمان مطالعه: {{ article.reading_time }} دقیقه</span>
+            </div>
+            <p>{{ article.summary|truncatewords:30 }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="no-results">
+        <i class="fas fa-search"></i>
+        <p>نتیجه‌ای برای جستجوی شما یافت نشد</p>
+        <a href="{% url 'article-list' %}" class="browse-btn">مشاهده همه مقالات</a>
+    </div>
+    {% endif %}
+</section>
+{% endblock %}

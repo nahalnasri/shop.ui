@@ -1,0 +1,29 @@
+{# templates/blog/list.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}وبلاگ - HRSight{% endblock %}
+
+{% block content %}
+<section class="blog-posts">
+    <h1>آخرین مطالب وبلاگ</h1>
+
+    <div class="posts-grid">
+        {% for post in posts %}
+        <a href="{% url 'blog-detail' post.slug %}" class="post-card">
+            <div class="post-image">
+                <img src="{{ post.main_image.url }}" alt="{{ post.title }}">
+            </div>
+            <div class="post-content">
+                <h2>{{ post.title }}</h2>
+                <div class="post-meta">
+                    <span><i class="far fa-user"></i> {{ post.author.username }}</span>
+                    <span><i class="far fa-calendar"></i> {{ post.published_date|date:"Y/m/d" }}</span>
+                </div>
+                <p>{{ post.summary|truncatewords:15 }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

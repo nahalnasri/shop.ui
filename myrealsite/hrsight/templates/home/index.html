@@ -1,0 +1,61 @@
+{# templates/home/index.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="hero">
+    <h1>hrsight</h1>
+    <p>منبع تخصصی مقالات و مطالب منابع انسانی</p>
+</section>
+
+<section class="featured-articles">
+    <h2>مقالات ویژه</h2>
+    <div class="articles-grid">
+        {% for article in featured_articles %}
+        <div class="article-card">
+            <img src="{{ article.main_image.url }}" alt="{{ article.title }}">
+            <div class="article-meta">
+                <span><i class="far fa-clock"></i> {{ article.reading_time }} دقیقه</span>
+                <span><i class="far fa-eye"></i> {{ article.view_count }}</span>
+                <span><i class="far fa-calendar"></i> {{ article.publish_date|date:"Y/m/d" }}</span>
+                {% if article.translator %}
+                <span><i class="fas fa-user-edit"></i> مترجم: {{ article.translator }}</span>
+                {% endif %}
+            </div>
+            <h3>{{ article.title }}</h3>
+            <p>{{ article.summary|truncatewords:20 }}</p>
+            <a href="{% url 'article-detail' article.slug %}" class="read-more">مطالعه بیشتر</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="popular-articles">
+    <h2>پربازدیدترین مقالات</h2>
+    <div class="articles-grid">
+        {% for article in popular_articles %}
+        <div class="article-card">
+            <img src="{{ article.main_image.url }}" alt="{{ article.title }}">
+            <div class="article-meta">
+                <span><i class="far fa-eye"></i> {{ article.view_count }} بازدید</span>
+            </div>
+            <h3>{{ article.title }}</h3>
+            <a href="{% url 'article-detail' article.slug %}" class="read-more">مطالعه مقاله</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="categories">
+    <h2>دسته‌بندی مقالات</h2>
+    <div class="categories-grid">
+        {% for cat in categories %}
+            <a href="{% url 'articles:category' category.id %}">
+{#        <a href="{% url 'article-category' cat.0 %}" class="category-card">#}
+            <h3>{{ cat.1 }}</h3>
+            <p>مقالات مرتبط با {{ cat.1 }}</p>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

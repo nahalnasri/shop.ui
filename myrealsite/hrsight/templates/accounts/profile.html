@@ -1,0 +1,55 @@
+{# accounts/profile.html #}
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}پروفایل کاربری - HRSight{% endblock %}
+
+{% block content %}
+<section class="profile-container">
+    <div class="profile-header">
+        <div class="avatar">
+            <img src="{% static 'images/default-avatar.png' %}" alt="پروفایل">
+        </div>
+        <div class="user-info">
+            <h2>{{ user.username }}</h2>
+            <p>عضو از {{ user.date_joined|date:"Y/m/d" }}</p>
+        </div>
+    </div>
+
+{#    <div class="profile-actions">#}
+{#        <a href="#" class="profile-btn">ویرایش پروفایل</a>#}
+{#        <a href="{% url 'logout' %}" class="logout-btn">خروج از حساب</a>#}
+{#    </div>#}
+
+    <div class="profile-sections">
+        <div class="section">
+            <h3>مقالات ذخیره شده</h3>
+            <div class="saved-articles">
+                {% for article in saved_articles %}
+                <div class="saved-item">
+                    <a href="{% url 'article-detail' article.slug %}">{{ article.title }}</a>
+                    <span>{{ article.publish_date|date:"Y/m/d" }}</span>
+                </div>
+                {% empty %}
+                <p class="empty">مقاله‌ای ذخیره نکرده‌اید.</p>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>نظرات من</h3>
+            <div class="user-comments">
+                {% for comment in user_comments %}
+                <div class="comment-item">
+                    <p>{{ comment.text|truncatewords:10 }}</p>
+                    <a href="{% url 'article-detail' comment.article.slug %}">مشاهده مقاله</a>
+                    <span>{{ comment.created_at|date:"Y/m/d" }}</span>
+                </div>
+                {% empty %}
+                <p class="empty">هنوز نظری ثبت نکرده‌اید.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

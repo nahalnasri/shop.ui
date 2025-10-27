@@ -1,0 +1,32 @@
+<header class="header">
+    <div class="container">
+        <a href="{% url 'home' %}" class="logo">HRSight</a>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="{% url 'home' %}">صفحه اصلی</a></li>
+                <li class="dropdown">
+                    <a href="#">فهرست موضوعی <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        {% for cat in categories %}
+                        <li><a href="{% url 'articles:category' cat.0 %}">{{ cat.1 }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </li>
+
+                {% if user.is_authenticated %}
+                <li class="dropdown">
+                    <a href="#"><i class="fas fa-user-circle"></i> حساب کاربری <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="{% url 'profile' %}"><i class="fas fa-user"></i> پروفایل</a></li>
+                        <li><a href="{% url 'logout' %}"><i class="fas fa-sign-out-alt"></i> خروج</a></li>
+                    </ul>
+                </li>
+                {% else %}
+                <li><a href="{% url 'login' %}" class="auth-link"><i class="fas fa-sign-in-alt"></i> ورود</a></li>
+                <li><a href="{% url 'register' %}" class="auth-link primary"><i class="fas fa-user-plus"></i> ثبت‌نام</a></li>
+                {% endif %}
+            </ul>
+        </nav>
+    </div>
+</header>

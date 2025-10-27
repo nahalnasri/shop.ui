@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="71a0157c-e60d-40ef-a5b6-c178d2ab6985" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/python.nahal.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/finalsite.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/db.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/finalsite/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/finalsite/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/finalsite/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/finalsite/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/finalsite/wsgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/home/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/migrations/0002_product_slug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/product/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/static/fonts/IRANSans_2.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/static/img/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/static/img/121032-iphone-16-pro-max.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/static/img/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/logout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/product.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/templates/verify.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/migrations/0002_register.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/migrations/0003_alter_purchase_product.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/finalsite/finalsite/user/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/jsLibraryMappings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/.idea/myrealsite.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/articles/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/db.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/home/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/hrsight/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/hrsight/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/hrsight/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/hrsight/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/hrsight/wsgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/static/images/article1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/static/images/google_logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/static/js/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/accounts/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/accounts/profile.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/accounts/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/articles/category.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/articles/detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/articles/list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/blog/detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/blog/list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/experts.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/home/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/partials/footer.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/partials/header.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/templates/search_results.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/migrations/0002_remove_customuser_date_updated_and_more.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myrealsite/hrsight/user/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/.idea/projectday33.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/db.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/email_marketing/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/email_marketing/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/email_marketing/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/email_marketing/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/email_marketing/wsgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/home/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projectday33/email_marketing/templates/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shop.ui/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/term4" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/term4/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/term4/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="34PXxQcHaTU3j6tczbCIJR9SOwD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="python.nahal" type="Python.DjangoServer" factoryName="Django server">
+      <module name="python.nahal" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-b26f3e71634d-JavaScript-PY-251.26094.141" />
+        <option value="bundled-python-sdk-9f8e2b94138c-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26094.141" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="71a0157c-e60d-40ef-a5b6-c178d2ab6985" name="Changes" comment="" />
+      <created>1761116426537</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761116426537</updated>
+      <workItem from="1761116427656" duration="39000" />
+    </task>
+    <servers />
+  </component>
+</project>
