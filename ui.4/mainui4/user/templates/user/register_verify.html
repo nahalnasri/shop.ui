@@ -1,0 +1,19 @@
+{#user/templates/user/register_verify.html#}
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ثبت نام</title>
+</head>
+<body>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">ثبت نام</button>
+    </form>
+</body>
+</html>
+
+

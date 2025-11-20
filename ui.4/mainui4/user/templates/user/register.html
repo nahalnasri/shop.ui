@@ -1,24 +1,27 @@
 {#user/templates/user/register.html#}
 {##}
-{#{% extends 'base.html' %}#}
-{#{% block content %}#}
+{#<!DOCTYPE html>#}
+{#<html>#}
+{#<head>#}
+{#    <title>ثبت نام</title>#}
+{#</head>#}
+{#<body>#}
+{##}
+    {# اینجا کد نمایش پیام‌ها رو اضافه می‌کنیم #}
+{#    {% if messages %}#}
+{#        <ul class="messages">#}
+{#            {% for message in messages %}#}
+{#                <li{% if message.tags %} class="{{ message.tags }}"{% endif %}>{{ message }}</li>#}
+{#            {% endfor %}#}
+{#        </ul>#}
+{#    {% endif %}#}
+{##}
 {#    <form method="post">#}
 {#        {% csrf_token %}#}
 {#        {{ form.as_p }}#}
-{#        <button type="submit">ارسال کد فعال سازی</button>#}
+{#        <button type="submit">ثبت نام</button>#}
 {#    </form>#}
-{#{% endblock %}#}
+{#</body>#}
+{#</html>#}
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>ثبت نام</title>
-</head>
-<body>
-    <form method="post">
-        {% csrf_token %}
-        {{ form.as_p }}
-        <button type="submit">ارسال کد فعال سازی</button>
-    </form>
-</body>
-</html>
+{% extends 'user/form.html' %}
